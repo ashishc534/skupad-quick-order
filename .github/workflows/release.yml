@@ -119,7 +119,6 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ env.TARGET_TAG }}
-          target_commitish: ${{ env.TARGET_TAG }}
           files: |
             ${{ steps.freemius.outputs.free_version }}
             ${{ steps.freemius.outputs.pro_version }}
