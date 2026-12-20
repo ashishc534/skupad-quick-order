@@ -4,7 +4,7 @@ Tags: woocommerce, quick order, sku, b2b, wholesale
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 WC requires at least: 9.0
@@ -57,6 +57,10 @@ No. The free paste-SKU workflow is fully unlocked under GPL-2.0-or-later. Pro fe
 
 Yes. Filter `pryviko_quick_order_can_use` to return true only for logged-in customers.
 
+= Do I need Freemius opt-in for the free paste pad? =
+
+No. The free paste-SKU workflow works without connecting. Opting in (Allow & Continue) only helps the author see active installs and offer Pro support — it is optional.
+
 = Does Free include file upload? =
 
 No. Free supports pasting SKU + quantity text into the pad. File upload and Sample CSV download are part of the optional Pro add-on.
@@ -67,11 +71,16 @@ After validating SKUs, click **Copy Order Link** to put a URL with `?pryviko=SKU
 
 == Screenshots ==
 
-1. Storefront Quick Order table with SKU rows, qty, live stock and unit-price badges, subtotal, and Add All to Cart.
-2. Paste SKUs tab with multi-line SKU, Qty input and valid/invalid validation feedback.
-3. WordPress page shortcode [pryviko_quick_order] filling the WooCommerce cart from one quick-order submit.
+1. Quick Order table — paste or type SKUs, see live stock/price badges, and add every valid line to the cart in one click.
+2. Paste SKUs — multi-line SKU + qty input with clear valid/invalid feedback before you commit the cart.
+3. Shortcode [pryviko_quick_order] on any page — wholesale buyers fill the WooCommerce cart without hunting the catalog.
 
 == Changelog ==
+
+= 1.1.1 =
+* Listing polish: clearer screenshot captions and FAQ (optional Freemius opt-in explained).
+* WordPress.org assets ready: icon 128/256 + banner 772×250 / 1544×500 (upload via SVN assets/ when approved).
+* No functional storefront changes vs 1.1.0 — freshness / discoverability release.
 
 = 1.1.0 =
 * Pro (Freemius): variation SKU attribute labels, CSV upload (512KB / 500 rows), saved lists (25×250), PO number & line notes.
@@ -97,6 +106,9 @@ After validating SKUs, click **Copy Order Link** to put a URL with `?pryviko=SKU
 * Initial release: paste-line SKU parser, catalog validator, REST validate + quick-order, shortcode UI, HPOS and Cart/Checkout Blocks compatibility declarations.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Listing/docs polish + WP.org icon/banner readiness. Free paste pad behavior unchanged from 1.1.0.
 
 = 1.1.0 =
 Pro features via Freemius, shareable order links, smart paste, load last order, and sample CSV. Free paste pad unchanged.

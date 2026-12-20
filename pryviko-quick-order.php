@@ -3,7 +3,7 @@
  * Plugin Name:       Pryviko – Quick Order & Paste-SKU Pad for WooCommerce
  * Plugin URI:        https://wordpress.org/plugins/pryviko-quick-order/
  * Description:       Paste SKU + quantity lines (comma, tab, or space-separated) and add validated lines to the WooCommerce cart in one step. Built for B2B and wholesale buyers. HPOS and Cart/Checkout Blocks compatible.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.6
  * Requires PHP:      8.0
  * Author:            ashishc534
@@ -76,7 +76,7 @@ if (function_exists('pqo_fs')) {
         do_action('pqo_fs_loaded');
     }
 
-    define('PRYVIKO_QUICK_ORDER_VERSION', '1.1.0');
+    define('PRYVIKO_QUICK_ORDER_VERSION', '1.1.1');
     define('PRYVIKO_QUICK_ORDER_FILE', __FILE__);
     define('PRYVIKO_QUICK_ORDER_DIR', plugin_dir_path(__FILE__));
     define('PRYVIKO_QUICK_ORDER_URL', plugin_dir_url(__FILE__));
